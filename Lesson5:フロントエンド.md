@@ -1,0 +1,39 @@
+[フロントエンドエンジニア](http://www.ezgate-mt.sakura.ne.jp/other/136.html)
+
+# javascriptを学ぶ
+
+* [基本事項](http://www.ajaxtower.jp/js/ini/)
+* [変数の宣言(var文)](http://www.ajaxtower.jp/js/var/index2.html)
+* [関数](http://www.ajaxtower.jp/js/function/)
+* [オブジェクトとnull](http://www.ajaxtower.jp/js/num/index7.html)
+* [オブジェクト](http://www.ajaxtower.jp/js/object/)  
+ ・[ドキュメント(document)](http://www.ajaxtower.jp/js/document/)  
+ ・[ウィンドウ(window)](http://www.ajaxtower.jp/js/window/)
+* 学習サイト  
+ ・<http://www.pori2.net/js/>  
+ ・<http://dotinstall.com/lessons/basic_javascript_v2>  
+ ・<http://codeprep.jp/ja/books/book/3>
+
+## 課題：サンプルプログラムを作ろう:Javascript-LV1
++ [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/omikuji_Q.php)
++ [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/chohan_Q.php)
+
+#フレームワーク
+[人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
+##jQueryフレームワーク
+### セレクター
+### DOMの構成操作
+### イベント
+
+## 課題：サンプルプログラムを作ろう:Javascript-LV2
++ 表示非表示
++ ゆっくりスクロール
++ twitter投稿型名前診断
+
+# イベントとタイマー処理
+* イベント処理：<http://www.ajaxtower.jp/js/event/>
+* タイマー処理：<http://www.ajaxtower.jp/js/window/index2.html>
+
+## 課題：サンプルプログラムを作ろう:Javascript-LV3
++ [スロットマシーン]()
+
