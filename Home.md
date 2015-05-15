@@ -14,7 +14,7 @@
 githubにアカウントを登録し、課題で作成したコードを各々がわかる名前でファイル名を作成しレポジトリに登録すること。  
 
 
-  [Lesson1]: Lesson1.md
+  [Lesson1]: https://github.com/shogirin/acthouse_pg_shortclass/wiki/Lesson1:%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AE%E5%9F%BA%E6%9C%AC
   [Lesson2]: Lesson2.md
   [Lesson3]: Lesson3.md
   [Lesson4]: Lesson4.md
