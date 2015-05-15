@@ -1,20 +1,23 @@
-# まずはプログラマーの気分を味わう
+#プログラムの基本
+***
+
+## まずはプログラマーの気分を味わう
 <http://www.hackertyper.com/>  
 　※上記の気分は、現実のイメージと大分異なる場合が、というか違います。
 
-# Webプログラミングとは？
+## Webプログラミングとは？
 
-## ノンプログラムとプログラミングサイトの違い
+### ノンプログラムとプログラミングサイトの違い
 * **静的Webページ**：アップロードされたHTMLがそのまま表示
 * **動的Webページ**：プログラムによりHTML内容が状況により変化
 
 <http://genxbeats.com/post/id/static-page-vs-dynamic-page>
 
-### 動的Webページを実現するには
+#### 動的Webページを実現するには
 * **クライアントサイド**からのアプローチ：**JavaScript**, Flash, Java, Silverlight, ActiveX
 * **サーバーサイド**からのアプローチ：PHP,Ruby,Python,Perl,Java,C#,Javascript(node.js),etc
 
-# 基本を学ぼう
+## 基本を学ぼう
 PHPを使って、どの言語にも共通する基本概念を覚えよう  
 <http://sandbox.onlinephpfunctions.com/>
 
@@ -35,7 +38,7 @@ PHPを使って、どの言語にも共通する基本概念を覚えよう
 ・<http://codeprep.jp/ja/books/book/34>  
 ・<http://www.phpbook.jp/tutorial/>
 
-# 課題：サンプルプログラムを作ろう(PHP-Lv1)
+## 課題：サンプルプログラムを作ろう(PHP-Lv1)
 + [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_php/omikuji_Q.php)
 + [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_php/chohan_Q.php)
 + [今月カレンダー](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_php/calender_Q.php)
