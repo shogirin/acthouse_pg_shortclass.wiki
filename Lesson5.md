@@ -16,8 +16,8 @@
  ・<http://codeprep.jp/ja/books/book/3>
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV1
-+ [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/omikuji_Q.php)
-+ [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/chohan_Q.php)
++ [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/omikuji_Q.html)
++ [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/chohan_Q.html)
 
 ## [フレームワーク](http://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
 + [人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
@@ -48,9 +48,9 @@
 + [リファレンス:イベント操作](http://semooh.jp/jquery/api/events/)
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV2
-+ 表示非表示
-+ twitter投稿型名前診断
-+ ゆっくりスクロール
++ [表示非表示](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/toggle_Q.html)
++ [twitter投稿型名前診断](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/twitter_Q.html)
++ [ゆっくりスクロール](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/scroll_Q.html)
 
 ## イベントとタイマー処理
 * [イベント処理]<http://www.ajaxtower.jp/js/event/>
