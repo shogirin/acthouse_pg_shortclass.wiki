@@ -26,6 +26,7 @@
 ###jQueryフレームワーク
 + [jQuery公式サイト](https://jquery.com/)
 + [jQuery日本語リファレンス](http://semooh.jp/jquery/)
++ [jQueryとは](http://jquery-master.net/basic/)
 
 #### セレクター
 + [セレクター入門](http://jquery-master.net/selectors/)
@@ -33,9 +34,17 @@
 + [いろんなセレクタ指定方法＋α](http://www.detelu.com/blog/2011/11/jquery-selector-traversing/)
 
 #### DOMの構成操作
-
++ [属性、CSS操作](http://jquery-master.net/attrcss/)
++ [HTML、テキスト、フォーム値の取得＆設定](http://jquery-master.net/manipulation/)
++ [DOMの属性制御](http://semooh.jp/jquery/api/attributes/)
++ [スタイル操作](http://semooh.jp/jquery/api/css/)
++ [DOMの制御・更新系操作](http://semooh.jp/jquery/api/manipulation/)
++ [エフェクト操作](http://semooh.jp/jquery/api/effects/)
 
 #### イベント
++ [イベント(1)](http://www.jquerystudy.info/tutorial/intro/event1.html)
++ [イベント(2)](http://www.jquerystudy.info/tutorial/intro/event2.html)
++ [イベント操作](http://semooh.jp/jquery/api/events/)
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV2
 + 表示非表示
