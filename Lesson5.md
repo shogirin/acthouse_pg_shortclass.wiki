@@ -32,6 +32,7 @@
 + [セレクター入門](http://jquery-master.net/selectors/)
 + [リファレンス:DOMの要素選択](http://semooh.jp/jquery/api/selectors/)
 + [いろんなセレクタ指定方法＋α](http://www.detelu.com/blog/2011/11/jquery-selector-traversing/)
++ [リファレンス:DOMの選択系操作](http://semooh.jp/jquery/api/traversing/)
 
 #### DOMの構成操作
 * [属性、CSS操作](http://jquery-master.net/attrcss/)
@@ -48,12 +49,12 @@
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV2
 + 表示非表示
-+ ゆっくりスクロール
 + twitter投稿型名前診断
++ ゆっくりスクロール
 
 ## イベントとタイマー処理
-* イベント処理：<http://www.ajaxtower.jp/js/event/>
-* タイマー処理：<http://www.ajaxtower.jp/js/window/index2.html>
+* [イベント処理]<http://www.ajaxtower.jp/js/event/>
+* [タイマー処理]<http://www.ajaxtower.jp/js/window/index2.html>
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
 + [スロットマシーン]()
