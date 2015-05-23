@@ -28,7 +28,13 @@
 + [jQuery日本語リファレンス](http://semooh.jp/jquery/)
 
 #### セレクター
++ [セレクター入門](http://jquery-master.net/selectors/)
++ [DOMの要素選択](http://semooh.jp/jquery/api/selectors/)
++ [いろんなセレクタ指定方法＋α](http://www.detelu.com/blog/2011/11/jquery-selector-traversing/)
+
 #### DOMの構成操作
+
+
 #### イベント
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV2
@@ -42,4 +48,3 @@
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
 + [スロットマシーン]()
-
