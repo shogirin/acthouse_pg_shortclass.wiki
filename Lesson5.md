@@ -19,9 +19,14 @@
 + [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/omikuji_Q.php)
 + [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/chohan_Q.php)
 
-##フレームワーク
-[人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
+## [フレームワーク](http://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
++ [人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
++ [はじめてのJavaScriptフレームワーク選び](http://codezine.jp/article/detail/8149)
+
 ###jQueryフレームワーク
++ [jQuery公式サイト](https://jquery.com/)
++ [jQuery日本語リファレンス](http://semooh.jp/jquery/)
+
 #### セレクター
 #### DOMの構成操作
 #### イベント
