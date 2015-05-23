@@ -34,12 +34,12 @@
 + [いろんなセレクタ指定方法＋α](http://www.detelu.com/blog/2011/11/jquery-selector-traversing/)
 
 #### DOMの構成操作
-+ [属性、CSS操作](http://jquery-master.net/attrcss/)
-+ [HTML、テキスト、フォーム値の取得＆設定](http://jquery-master.net/manipulation/)
-+ [リファレンス:DOMの属性制御](http://semooh.jp/jquery/api/attributes/)
-+ [リファレンス:スタイル操作](http://semooh.jp/jquery/api/css/)
-+ [リファレンス:DOMの制御・更新系操作](http://semooh.jp/jquery/api/manipulation/)
-+ [リファレンス:エフェクト操作](http://semooh.jp/jquery/api/effects/)
+* [属性、CSS操作](http://jquery-master.net/attrcss/)
+* [HTML、テキスト、フォーム値の取得＆設定](http://jquery-master.net/manipulation/)
+* [リファレンス:DOMの属性制御](http://semooh.jp/jquery/api/attributes/)
+* [リファレンス:スタイル操作](http://semooh.jp/jquery/api/css/)
+* [リファレンス:DOMの制御・更新系操作](http://semooh.jp/jquery/api/manipulation/)
+* [リファレンス:エフェクト操作](http://semooh.jp/jquery/api/effects/)
 
 #### イベント
 + [イベント(1)](http://www.jquerystudy.info/tutorial/intro/event1.html)
