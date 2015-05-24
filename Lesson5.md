@@ -19,7 +19,12 @@
 + [おみくじ](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/omikuji_Q.html)
 + [丁半](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/chohan_Q.html)
 
-## [フレームワーク](http://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
+## DOMとイベント
++ [DOMとは？](http://www.doraneko.org/misc/dom10/19981001/introduction.html)
++ [イベントとは？](http://www.ajaxtower.jp/js/event/)
+
+## フレームワーク 
+[フレームワークとは？](http://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
 + [人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
 + [はじめてのJavaScriptフレームワーク選び](http://codezine.jp/article/detail/8149)
 
@@ -52,8 +57,7 @@
 + [twitter投稿型名前診断](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/twitter_Q.html)
 + [ゆっくりスクロール](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/scroll_Q.html)
 
-## イベントとタイマー処理
-* [イベント処理]<http://www.ajaxtower.jp/js/event/>
+## タイマー処理
 * [タイマー処理]<http://www.ajaxtower.jp/js/window/index2.html>
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
