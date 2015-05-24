@@ -57,8 +57,12 @@
 + [twitter投稿型名前診断](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/twitter_Q.html)
 + [ゆっくりスクロール](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/scroll_Q.html)
 
-## タイマー処理
-* [タイマー処理]<http://www.ajaxtower.jp/js/window/index2.html>
+## タイミングイベント
+[JavaScript でタイマーを使う](http://lifelog.main.jp/wordpress/?p=536)
+
+* [setTimeout()](<http://www.ajaxtower.jp/js/window/index2.html>)
+* [setInterval(),setTimeout()](http://javascriptist.net/ref/window.clearInterval.html)
+
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
 + [スロットマシーン]()
