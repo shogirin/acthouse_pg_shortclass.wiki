@@ -65,4 +65,4 @@
 
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
-+ [スロットマシーン](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/slot_Q.html)
+* [スロットマシーン](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/slot_Q.html)
