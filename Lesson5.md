@@ -61,7 +61,7 @@
 [JavaScript でタイマーを使う](http://lifelog.main.jp/wordpress/?p=536)
 
 * [setTimeout()](<http://www.ajaxtower.jp/js/window/index2.html>)
-* [setInterval(),setTimeout()](http://javascriptist.net/ref/window.clearInterval.html)
+* [setInterval(),clearInterval()](http://javascriptist.net/ref/window.clearInterval.html)
 
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
