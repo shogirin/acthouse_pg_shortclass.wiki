@@ -14,6 +14,7 @@
 XMLベースのRPCプロトコル  
 + WebSocket  
 クライアントとサーバ間で双方向リアルタイム通信を実現する通信プロトコル(TCP)  
+[サンプル](http://blog.etsukata.com/2010/10/nodejs-websocket-canvas.html)  
 + WebRTC  
 Webブラウザ上で双方向リアルタイム通信を実現するためのフレームワーク(UDP)
 
