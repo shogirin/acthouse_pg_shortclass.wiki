@@ -4,7 +4,7 @@
 + [古くて新しいAjaxの真実を見極める](http://www.atmarkit.co.jp/fwcr/special/ajax01/01.html)
 
 ## Ajaxのサンプル
-
++ googleマップ
 + [jQuery API を使って作った、Ajaxに関するちょっと便利なサンプル集](http://alphasis.info/jquery-api/gyakubiki/ajax/)
 + [DHTML＆AJAX アイデア見本帖](http://www.shoeisha.com/book/hp/dhtml/)
 
