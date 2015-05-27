@@ -1,7 +1,7 @@
 # フロントエンド
 [フロントエンドエンジニア](http://www.ezgate-mt.sakura.ne.jp/other/136.html)
 
-## javascriptができる
+## javascriptでできること
 [DHTML＆AJAX アイデア見本帖](http://www.shoeisha.com/book/hp/dhtml/)
 
 ## javascriptを学ぶ
