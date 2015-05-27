@@ -2,8 +2,9 @@
 [フロントエンドエンジニア](http://www.ezgate-mt.sakura.ne.jp/other/136.html)
 
 ## javascriptでできること
-[DHTML＆AJAX アイデア見本帖](http://www.shoeisha.com/book/hp/dhtml/)
-[かんたんなゲーム](http://ouenbu.com/game/)
++ [DHTML＆AJAX アイデア見本帖](http://www.shoeisha.com/book/hp/dhtml/)
++ [かんたんなゲーム](http://ouenbu.com/game/)
++ [the code player](http://thecodeplayer.com/)
 
 ## javascriptを学ぶ
 
