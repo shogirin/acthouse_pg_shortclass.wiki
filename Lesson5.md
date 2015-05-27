@@ -30,6 +30,7 @@
 [フレームワークとは？](http://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
 + [人気上昇中のJavaScriptライブラリを調べてみた2015年版](http://www.buildinsider.net/web/popularjslib/2015)
 + [はじめてのJavaScriptフレームワーク選び](http://codezine.jp/article/detail/8149)
++ [HTML5でゲーム開発。JavaScriptゲームフレームワークまとめ](http://blog.mb.cloud.nifty.com/?p=1311)
 
 ###jQueryフレームワーク
 + [jQuery公式サイト](https://jquery.com/)
