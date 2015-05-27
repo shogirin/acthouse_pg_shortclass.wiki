@@ -7,6 +7,14 @@
 + googleマップ
 + [jQuery API を使って作った、Ajaxに関するちょっと便利なサンプル集](http://alphasis.info/jquery-api/gyakubiki/ajax/)
 
+## WebAPIとJSON
++ [「Web API」が熱い！](http://www.atmarkit.co.jp/ait/articles/0703/13/news095.html)
++ [JSON](http://www.json.org/json-ja.html)
+
+## 外部API
++ [お天気Webサービス仕様](http://weather.livedoor.com/weather_hacks/webservice)
++ [すべてのビジネスマンに役立つAPI一覧](http://keiei.freee.co.jp/2014/07/10/api/)
+
 ## 雑談
 ### 様々な通信技術
 
