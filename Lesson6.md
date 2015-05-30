@@ -10,6 +10,7 @@
 ## WebAPIとJSON
 + [「Web API」が熱い！](http://www.atmarkit.co.jp/ait/articles/0703/13/news095.html)
 + [JSON](http://www.json.org/json-ja.html)
++ [クロスドメイン制約](http://tutty.info/496)
 
 ## 外部API
 + [お天気Webサービス仕様](http://weather.livedoor.com/weather_hacks/webservice)
