@@ -40,3 +40,4 @@ Webブラウザ上で双方向リアルタイム通信を実現するための�
 [Webアプリ開発者のためのHTML5セキュリティ入門](http://www.slideshare.net/muneakinishimura/webhtml5-31749532)
 
 ### 課題：サンプルプログラムを作ろう:Javascript-LV3
+[簡易沖縄天気情報](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/weatherAPI_Q.html)
