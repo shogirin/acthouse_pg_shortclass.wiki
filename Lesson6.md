@@ -16,6 +16,14 @@
 + [お天気Webサービス仕様](http://weather.livedoor.com/weather_hacks/webservice)
 + [すべてのビジネスマンに役立つAPI一覧](http://keiei.freee.co.jp/2014/07/10/api/)
 
+javascriptで外部APIを試す際は、以下の内容のphpをサーバーに配置し、クロスドメインのブロックを避ける
+```php
+<?php
+header('Access-Control-Allow-Origin: *');
+if(isset($_GET["url"])) echo file_get_contents($_GET["url"]);
+```
+
+
 ## 雑談
 ### 様々な通信技術
 
