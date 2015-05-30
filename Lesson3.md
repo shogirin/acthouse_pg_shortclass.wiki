@@ -2,7 +2,6 @@
 ## PHPマニュアル
 <http://php.net/manual/ja/>
 
-+ [関数](http://www.phpbook.jp/func/)
 + [クラスとオブジェクト](http://www.phpbook.jp/tutorial/class/)
 + [外部ファイルの読み込み](http://www.php-labo.net/tutorial/php/include.html)
 
