@@ -14,3 +14,5 @@ SEOに重要なクローラーに非同期で表示される情報を認識さ�
 + [SinglePageApplicationにおける問題点と対応](http://qiita.com/takeshy/items/b7e1b6bd30d12ecb02c6)
 
 # HTML5アプリ
+http://d.hatena.ne.jp/keyword/HTML5
+http://www.atmarkit.co.jp/fwcr/design/index/index_html5app.html
