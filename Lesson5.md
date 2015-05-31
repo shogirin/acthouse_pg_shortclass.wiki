@@ -3,7 +3,7 @@
 
 ## javascriptでできること
 + [DHTML＆AJAX アイデア見本帖](http://www.shoeisha.com/book/hp/dhtml/)
-+ [かんたんなゲーム](http://ouenbu.com/game/)
++ [JavaScript ゲーム集](http://plaza.harmonix.ne.jp/~jimmeans/gameindex.html)
 + [the code player](http://thecodeplayer.com/)
 
 ## javascriptを学ぶ
