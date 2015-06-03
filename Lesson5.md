@@ -63,6 +63,10 @@
 + [twitter投稿型名前診断](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/twitter_Q.html)
 + [ゆっくりスクロール](https://github.com/shogirin/acthouse_pg_shortclass/blob/master/practice_js/scroll_Q.html)
 
+## 別途資料
++ [基本復習]{http://ozpa-h4.com/2012/11/07/jquery-lecture/}
++ [応用サンプル]{http://www.shiftbrain.co.jp/book/jquery/}
+
 ## タイミングイベント
 [JavaScript でタイマーを使う](http://lifelog.main.jp/wordpress/?p=536)
 
