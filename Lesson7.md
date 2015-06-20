@@ -14,8 +14,9 @@ SEOに重要なクローラーに非同期で表示される情報を認識さ�
 + [SinglePageApplicationにおける問題点と対応](http://qiita.com/takeshy/items/b7e1b6bd30d12ecb02c6)
 
 # HTML5アプリ
-http://d.hatena.ne.jp/keyword/HTML5
-http://www.atmarkit.co.jp/fwcr/design/index/index_html5app.html
++ http://d.hatena.ne.jp/keyword/HTML5
++ http://html5.imedia-web.net/
++ http://www.atmarkit.co.jp/fwcr/design/index/index_html5app.html
 
 ## HTML5埋め込みタグ
 + [embed](http://www.htmq.com/html5/embed.shtml) …… プラグインデータを埋め込む
