@@ -23,3 +23,6 @@ http://www.atmarkit.co.jp/fwcr/design/index/index_html5app.html
 + [audio](http://www.htmq.com/html5/audio.shtml) ……… 音声を再生する
 + [source](http://www.htmq.com/html5/source.shtml) …… 動画や音声などのURLや種類を指定する
 + [canvas](http://www.htmq.com/html5/canvas.shtml) …… 図形を描く
+
+課題：サンプルプログラムを作ろう:Javascript-LV4
+[お絵かきアプリを作る](http://blog.livedoor.jp/memerelics/archives/3207042.html)
