@@ -1,1 +1,15 @@
 # HTML5によるスマフォアプリ
+
+## マルチプラットフォーム
+複数のOSに対応したアプリケーション。  
+異なるOSのスマートフォンアプリを実現する場合、以下のツールがよく使われる。
++ PhoneGap/Cordova
++ Titanium
++ Unity
+
+## ハイブリッドアプリ
+本来、各OSのアプリに対応した言語をネイティブアプリと呼ばれるのに対して、webのフロントエンド技術を用いて作られたアプリをハイブリットアプリと呼ぶ。  
+HTML5+javascriptによるハイブリットアプリの実現には、PhoneGap/Cordovaが有名。
+
+## PhoneGap/Cordova
++ [PhoneGapとCordovaの違い](http://furoshiki.hatenadiary.jp/entry/2014/07/23/084643)
