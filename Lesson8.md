@@ -13,3 +13,10 @@ HTML5+javascriptによるハイブリットアプリの実現には、PhoneGap/C
 
 ## PhoneGap/Cordova
 + [PhoneGapとCordovaの違い](http://furoshiki.hatenadiary.jp/entry/2014/07/23/084643)
+
+## ハイブリッドアプリ開発環境の構築
+
++ iOSアプリの開発 → [XCode](https://developer.apple.com/xcode/downloads/)
++ Androidアプリの開発 → [Android Studio](https://developer.android.com/sdk/index.html)
+
+[PhoneGapのインストール](http://phonegap.com/install/)
