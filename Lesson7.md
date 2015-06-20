@@ -10,7 +10,7 @@
 JavaScriptである為、ソースを容易に解読でき、安易な設計はセキュリティの不備につながる。  
 SEOに重要なクローラーに非同期で表示される情報を認識させるには、工夫が必要。
 
-+ [SPAを構築するときに知っておいた方がいい7つの課題](http://blog.mitsuruog.info/2014/01/spa7.html)
++ [SPAを構築するときに知っておいた方がいい7つの課題](http://blog.mitsuruog.info/2014/01/spa7.html)
 + [SinglePageApplicationにおける問題点と対応](http://qiita.com/takeshy/items/b7e1b6bd30d12ecb02c6)
 
 # HTML5アプリ
