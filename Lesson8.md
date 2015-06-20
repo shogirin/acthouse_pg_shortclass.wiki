@@ -23,3 +23,7 @@ HTML5+javascriptによるハイブリットアプリの実現には、PhoneGap/C
 PhoneGap
 + [PhoneGap Build](https://creative.adobe.com/ja/products/phonegap-build)
 + [PhoneGapのインストール](http://phonegap.com/install/)
+
+PhoneGap連携ツール
++ Dreamweaver
++ [Monaco](http://phonegap-fan.com/school/katsuya_2_1.php)
