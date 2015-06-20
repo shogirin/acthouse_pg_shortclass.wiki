@@ -16,3 +16,10 @@ SEOに重要なクローラーに非同期で表示される情報を認識さ�
 # HTML5アプリ
 http://d.hatena.ne.jp/keyword/HTML5
 http://www.atmarkit.co.jp/fwcr/design/index/index_html5app.html
+
+## HTML5埋め込みタグ
++ [embed](http://www.htmq.com/html5/embed.shtml) …… プラグインデータを埋め込む
++ [video](http://www.htmq.com/html5/video.shtml) …… 動画を再生する
++ [audio](http://www.htmq.com/html5/audio.shtml) ……… 音声を再生する
++ [source](http://www.htmq.com/html5/source.shtml) …… 動画や音声などのURLや種類を指定する
++ [canvas](http://www.htmq.com/html5/canvas.shtml) …… 図形を描く
