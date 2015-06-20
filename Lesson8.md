@@ -20,6 +20,6 @@ HTML5+javascriptによるハイブリットアプリの実現には、PhoneGap/C
 + iOSアプリの開発 → [XCode](https://developer.apple.com/xcode/downloads/)
 + Androidアプリの開発 → [Android Studio](https://developer.android.com/sdk/index.html)
 
-PhoneGapのインストール
+PhoneGap
 + [PhoneGap Build](https://creative.adobe.com/ja/products/phonegap-build)
 + [PhoneGapのインストール](http://phonegap.com/install/)
