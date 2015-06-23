@@ -26,5 +26,5 @@ SEOに重要なクローラーに非同期で表示される情報を認識さ�
 + [canvas](http://www.htmq.com/html5/canvas.shtml) …… 図形を描く
 
 ## 課題：サンプルプログラムを作ろう:Javascript-LV4
-+ [お絵かきアプリを作る](http://wise9.jp/archives/1151)
++ [お絵かきアプリを作る](http://wise9.jp/archives/1151)  
 http://www.html5.jp/canvas/
