@@ -3,7 +3,7 @@
 ## マルチプラットフォーム
 複数のOSに対応したアプリケーション。  
 異なるOSのスマートフォンアプリを実現する場合、以下のツールがよく使われる。
-+ PhoneGap/Cordova
++ [PhoneGap](http://phonegap.com/)/[Cordova](https://cordova.apache.org/)
 + Titanium
 + Unity
 
