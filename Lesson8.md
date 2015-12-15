@@ -24,7 +24,10 @@ PhoneGap
 + [PhoneGap Build](https://creative.adobe.com/ja/products/phonegap-build)
 + [PhoneGapのインストール](http://phonegap.com/install/)
 
-PhoneGap連携IDE
+Cordova
++ [Getstarted](https://cordova.apache.org/#getstarted)
+
+PhoneGap/Cordova連携IDE
 + Dreamweaver
 + [Monaco](http://phonegap-fan.com/school/katsuya_2_1.php)
 
