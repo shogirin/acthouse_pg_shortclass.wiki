@@ -27,3 +27,6 @@ PhoneGap
 PhoneGap連携IDE
 + Dreamweaver
 + [Monaco](http://phonegap-fan.com/school/katsuya_2_1.php)
+
+HTML5 API
+http://www.htmq.com/api/
