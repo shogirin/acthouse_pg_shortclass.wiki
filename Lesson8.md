@@ -4,8 +4,8 @@
 複数のOSに対応したアプリケーション。  
 異なるOSのスマートフォンアプリを実現する場合、以下のツールがよく使われる。
 + [PhoneGap](http://phonegap.com/)/[Cordova](https://cordova.apache.org/)
-+ Titanium
-+ Unity
++ [Titanium](http://www.appcelerator.com/product/)
++ [Unity](http://japan.unity3d.com/)
 
 ## ハイブリッドアプリ
 各OSのアプリに対応した言語で作られたアプリをネイティブアプリと呼ばれるのに対して、webのフロントエンド技術を用いて作られたアプリをハイブリットアプリと呼ぶ。  
