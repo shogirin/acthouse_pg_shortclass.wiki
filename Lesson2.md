@@ -24,9 +24,9 @@
 ネットワーク通信の基本
 
 * [IPアドレスとホスト](http://x68000.q-e-d.net/~68user/net/net-1.html)  
-* [ポート](http://www.cman.jp/network/term/port.html)
-・[ポートの設定方法①](http://d.hatena.ne.jp/Loups-garous/20120917/1347900472)  
-・[ポートの設定方法②](http://te2u.hatenablog.jp/entry/2013/09/12/215031)
+* [ポート](http://www.cman.jp/network/term/port.html)  
+ [ポートの設定方法①](http://d.hatena.ne.jp/Loups-garous/20120917/1347900472)  
+ [ポートの設定方法②](http://te2u.hatenablog.jp/entry/2013/09/12/215031)
 
 #### vi(vim)エディタの使い方
 <http://net-newbie.com/linux/commands/vi.html>  
